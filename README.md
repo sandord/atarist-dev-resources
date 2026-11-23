@@ -154,7 +154,13 @@ This section contains resources for cross-compiling Atari ST software from other
 ## Music composition tools
 
 - [MaxYMiser](https://www.preromanbritain.com/maxymiser)
+  - The de facto standard native chip tune tracker for the ST.
+- [TTRAK](https://ttrak2149.com)
+  - A YM2149 Chip Tracker for the Atari ST family of computers, designed with ease of use in mind and comes with a powerful instrument editor designed to get the very best (and worst) out of the YM2149.
 - [Arkos Tracker](https://www.julien-nevo.com/arkostracker)
+  - The reference composing tool for AY-3-8912 and YM-2149F. It is cross-platform (Windows, Mac, Linux) and open source.
+- [RhYMe](https://rhyme.st)
+  - An Atari ST chiptune tracker for the modern desktop (Windows, macOS and Linux), combined with a highly optimized streaming player for the ST.
 
 ## Source code collections
 
